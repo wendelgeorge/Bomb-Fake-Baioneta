@@ -67,6 +67,8 @@ VCC → 5V
 GND → GND
 Saída → Pode ser usada para desativar a bomba cortando a energia
 
+----------------------------------------------------------------------------
+
 📌 Código para Arduino
 Segue um código base para a bomba Airsoft:
 #include <Wire.h>
@@ -187,6 +189,7 @@ void explodirBomba() {
   lcd.clear();
 }
 
+-------------------------------------------------------------------
 
 📌 Como Funciona o Código:
 No início, a bomba está desativada e pede para pressionar 'A' para ativar.
